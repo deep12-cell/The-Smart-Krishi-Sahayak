@@ -1,0 +1,6 @@
+{
+  "name": "Smart Krishi Sahayak",
+  "description": "Smart Technology for Better Farming — AI-based bilingual crop disease detection, calibrated agronomy diagnostics, semantic symptom matching, live Hindi-English voice translation, and farming guidance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
